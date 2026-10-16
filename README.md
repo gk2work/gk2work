@@ -11,6 +11,8 @@
 
 I am a **Verification Engineer** with strong expertise in **SystemVerilog, UVM, and Formal Verification (SVA)**. I enjoy working at the intersection of **hardware verification and AI**, building intelligent tools that improve productivity and verification quality.
 
+Developed a Formal Verification Tool named FormalVerify. You can check out the tool and run the formal proof using your RTL Design file and SystemVerilog assertions file at https://www.formalverify.xyz .
+
 * 🔍 Passionate about **formal verification & assertion-based design**
 * 🤖 Exploring **Agentic AI + RAG for hardware automation**
 * 🛠️ Building tools that simplify **RTL verification workflows**
