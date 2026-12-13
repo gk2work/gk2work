@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Gautam Kumar
 
-🚀 **Verification Engineer | Formal Verification | AI + Hardware Enthusiast** | Machine Learning Engineer
+🚀 **| Python Developer | Verification Engineer | Formal Verification | AI + Hardware Enthusiast** | Machine Learning Engineer
 
 📍 Bangalore, India
 📧 [gkt2work@gmail.com](mailto:gkt2work@gmail.com)
