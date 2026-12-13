@@ -63,7 +63,7 @@ Developed a Formal Verification Tool named FormalVerify. You can check out the t
 * Performed **debugging, regression, and coverage closure**
 * Built **automation scripts** for regression workflows
 
-### 🔹 Intern – GenAI Applications
+### 🔹 AI/ML Engineer
 
 * Developed **Agentic AI chatbot systems**
 * Implemented **RAG-based pipelines** for improved LLM outputs
